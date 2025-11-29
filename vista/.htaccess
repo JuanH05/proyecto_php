@@ -1,0 +1,15 @@
+# Habilitar display de errores - IMPORTANTE PARA DEBUG
+php_flag display_errors On
+php_value error_reporting 32767
+php_flag display_startup_errors On
+
+# Permitir sobrescribir configuración
+Options -Indexes
+DirectoryIndex index.php
+
+# Deshabilitar magic quotes (si existen)
+php_flag magic_quotes_gpc Off
+
+# Aumentar tiempo de ejecución
+php_value max_execution_time 300
+php_value memory_limit 128M
